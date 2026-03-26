@@ -1,5 +1,7 @@
 import json
 import os
+import gc
+import torch
 from huggingface_hub import hf_hub_download
 from .onnx_model import KittenTTS_1_Onnx
 
@@ -13,6 +15,7 @@ class KittenTTS:
         Args:
             model_name: Hugging Face repository ID or model name
             cache_dir: Directory to cache downloaded files
+            backend: Backend to use ('cuda', 'cpu', 'amd_gpu', or None)
         """
         # Handle different model name formats
         if "/" not in model_name:
@@ -22,6 +25,7 @@ class KittenTTS:
             repo_id = model_name
             
         self.model = download_from_huggingface(repo_id=repo_id, cache_dir=cache_dir, backend=backend)
+        self.backend = backend
     
     def generate(self, text, voice="expr-voice-5-m", speed=1.0, clean_text=False):
         """Generate audio from text.
@@ -30,11 +34,11 @@ class KittenTTS:
             text: Input text to synthesize
             voice: Voice to use for synthesis
             speed: Speech speed (1.0 = normal)
+            clean_text: Whether to clean the text before processing
             
         Returns:
             Audio data as numpy array
         """
-        print(f"Generating audio for text: {text}")
         return self.model.generate(text, voice=voice, speed=speed, clean_text=clean_text)
 
     def generate_stream(self, text, voice="expr-voice-5-m", speed=1.0, clean_text=False):

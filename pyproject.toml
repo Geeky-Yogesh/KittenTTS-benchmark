@@ -22,10 +22,12 @@ dependencies = [
     "spacy",
     "espeakng_loader",
     "misaki[en]>=0.9.4",
-    "onnxruntime",
+    "onnxruntime-gpu",
     "soundfile",
     "numpy",
     "huggingface_hub",
+    "pyarrow>=17.0.0",
+    "datasets>=3.1.0",
 ]
 
 [project.urls]

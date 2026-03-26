@@ -1,0 +1,3962 @@
+[
+  {
+    "sample_id": 6426,
+    "processing_time": 5.2288289809948765,
+    "timestamp": 1774527849.6857045,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_1/b1_06426_train.wav"
+  },
+  {
+    "sample_id": 6430,
+    "processing_time": 7.037251116998959,
+    "timestamp": 1774527849.6857092,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_1/b1_06430_train.wav"
+  },
+  {
+    "sample_id": 6429,
+    "processing_time": 8.586671267999918,
+    "timestamp": 1774527849.6857107,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_1/b1_06429_train.wav"
+  },
+  {
+    "sample_id": 6427,
+    "processing_time": 9.925206430008984,
+    "timestamp": 1774527849.6857111,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_1/b1_06427_train.wav"
+  },
+  {
+    "sample_id": 6431,
+    "processing_time": 8.100015442993026,
+    "timestamp": 1774527849.685712,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_1/b1_06431_train.wav"
+  },
+  {
+    "sample_id": 6428,
+    "processing_time": 14.091147218001424,
+    "timestamp": 1774527849.6857126,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_1/b1_06428_train.wav"
+  },
+  {
+    "sample_id": 6433,
+    "processing_time": 5.908326018005027,
+    "timestamp": 1774527849.685713,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_1/b1_06433_train.wav"
+  },
+  {
+    "sample_id": 6434,
+    "processing_time": 6.177409423005884,
+    "timestamp": 1774527849.6857133,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_1/b1_06434_train.wav"
+  },
+  {
+    "sample_id": 6436,
+    "processing_time": 5.057302285000333,
+    "timestamp": 1774527849.6857145,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_1/b1_06436_train.wav"
+  },
+  {
+    "sample_id": 6432,
+    "processing_time": 13.483442220007419,
+    "timestamp": 1774527849.685715,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_1/b1_06432_train.wav"
+  },
+  {
+    "sample_id": 6435,
+    "processing_time": 7.730388159994618,
+    "timestamp": 1774527849.6857154,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_1/b1_06435_train.wav"
+  },
+  {
+    "sample_id": 6437,
+    "processing_time": 6.599932737008203,
+    "timestamp": 1774527849.685716,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_1/b1_06437_train.wav"
+  },
+  {
+    "sample_id": 6438,
+    "processing_time": 7.813772039007745,
+    "timestamp": 1774527849.6857164,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_1/b1_06438_train.wav"
+  },
+  {
+    "sample_id": 6440,
+    "processing_time": 5.600081682001473,
+    "timestamp": 1774527849.685717,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_1/b1_06440_train.wav"
+  },
+  {
+    "sample_id": 6441,
+    "processing_time": 6.652067637012806,
+    "timestamp": 1774527849.6857176,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_1/b1_06441_train.wav"
+  },
+  {
+    "sample_id": 6439,
+    "processing_time": 10.022176548998686,
+    "timestamp": 1774527849.685718,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_1/b1_06439_train.wav"
+  },
+  {
+    "sample_id": 6444,
+    "processing_time": 3.155589999005315,
+    "timestamp": 1774527849.6857185,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_1/b1_06444_train.wav"
+  },
+  {
+    "sample_id": 6442,
+    "processing_time": 10.43229151298874,
+    "timestamp": 1774527849.6857193,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_1/b1_06442_train.wav"
+  },
+  {
+    "sample_id": 6447,
+    "processing_time": 3.737259867004468,
+    "timestamp": 1774527849.6857197,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_1/b1_06447_train.wav"
+  },
+  {
+    "sample_id": 6446,
+    "processing_time": 4.087735156004783,
+    "timestamp": 1774527849.6857202,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_1/b1_06446_train.wav"
+  },
+  {
+    "sample_id": 6443,
+    "processing_time": 10.233559215994319,
+    "timestamp": 1774527885.777006,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_1/b1_06443_train.wav"
+  },
+  {
+    "sample_id": 6451,
+    "processing_time": 4.82221549199312,
+    "timestamp": 1774527885.7770073,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_1/b1_06451_train.wav"
+  },
+  {
+    "sample_id": 6449,
+    "processing_time": 6.023648517002584,
+    "timestamp": 1774527885.7770078,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_1/b1_06449_train.wav"
+  },
+  {
+    "sample_id": 6445,
+    "processing_time": 11.875235169994994,
+    "timestamp": 1774527885.777008,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_1/b1_06445_train.wav"
+  },
+  {
+    "sample_id": 6448,
+    "processing_time": 10.928299574996345,
+    "timestamp": 1774527885.7770085,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_1/b1_06448_train.wav"
+  },
+  {
+    "sample_id": 6450,
+    "processing_time": 9.483730185995228,
+    "timestamp": 1774527885.7770092,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_1/b1_06450_train.wav"
+  },
+  {
+    "sample_id": 6454,
+    "processing_time": 6.849040116998367,
+    "timestamp": 1774527885.7770095,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_1/b1_06454_train.wav"
+  },
+  {
+    "sample_id": 6453,
+    "processing_time": 7.58787485799985,
+    "timestamp": 1774527885.77701,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_1/b1_06453_train.wav"
+  },
+  {
+    "sample_id": 6455,
+    "processing_time": 4.536904861000949,
+    "timestamp": 1774527885.7770102,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_1/b1_06455_train.wav"
+  },
+  {
+    "sample_id": 6458,
+    "processing_time": 6.447284829002456,
+    "timestamp": 1774527885.7770104,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_1/b1_06458_train.wav"
+  },
+  {
+    "sample_id": 6456,
+    "processing_time": 11.546635424994747,
+    "timestamp": 1774527885.7770112,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_1/b1_06456_train.wav"
+  },
+  {
+    "sample_id": 6457,
+    "processing_time": 8.176441194998915,
+    "timestamp": 1774527885.7770114,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_1/b1_06457_train.wav"
+  },
+  {
+    "sample_id": 6452,
+    "processing_time": 17.930867349001346,
+    "timestamp": 1774527885.7770119,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_1/b1_06452_train.wav"
+  },
+  {
+    "sample_id": 6459,
+    "processing_time": 10.379313208002714,
+    "timestamp": 1774527885.7770126,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_1/b1_06459_train.wav"
+  },
+  {
+    "sample_id": 6461,
+    "processing_time": 6.401028192995,
+    "timestamp": 1774527885.7770128,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_1/b1_06461_train.wav"
+  },
+  {
+    "sample_id": 6463,
+    "processing_time": 5.687073982000584,
+    "timestamp": 1774527885.7770133,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_1/b1_06463_train.wav"
+  },
+  {
+    "sample_id": 6460,
+    "processing_time": 9.295957656999235,
+    "timestamp": 1774527885.7770135,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_1/b1_06460_train.wav"
+  },
+  {
+    "sample_id": 6465,
+    "processing_time": 4.17473892000271,
+    "timestamp": 1774527885.777014,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_1/b1_06465_train.wav"
+  },
+  {
+    "sample_id": 6464,
+    "processing_time": 8.968535487991176,
+    "timestamp": 1774527885.7770143,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_1/b1_06464_train.wav"
+  },
+  {
+    "sample_id": 6467,
+    "processing_time": 5.991222943994217,
+    "timestamp": 1774527885.7770147,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_1/b1_06467_train.wav"
+  },
+  {
+    "sample_id": 6469,
+    "processing_time": 4.03634096600581,
+    "timestamp": 1774527921.1825461,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_1/b1_06469_train.wav"
+  },
+  {
+    "sample_id": 6462,
+    "processing_time": 16.423244908000925,
+    "timestamp": 1774527921.1825492,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_1/b1_06462_train.wav"
+  },
+  {
+    "sample_id": 6466,
+    "processing_time": 13.134217186991009,
+    "timestamp": 1774527921.1825504,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_1/b1_06466_train.wav"
+  },
+  {
+    "sample_id": 6468,
+    "processing_time": 12.589822184992954,
+    "timestamp": 1774527921.1825514,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_1/b1_06468_train.wav"
+  },
+  {
+    "sample_id": 6470,
+    "processing_time": 9.565636858998914,
+    "timestamp": 1774527921.1825519,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_1/b1_06470_train.wav"
+  },
+  {
+    "sample_id": 6473,
+    "processing_time": 3.775415864001843,
+    "timestamp": 1774527921.1825523,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_1/b1_06473_train.wav"
+  },
+  {
+    "sample_id": 6471,
+    "processing_time": 8.873902466002619,
+    "timestamp": 1774527921.182553,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_1/b1_06471_train.wav"
+  },
+  {
+    "sample_id": 6474,
+    "processing_time": 7.098216614002013,
+    "timestamp": 1774527921.1825535,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_1/b1_06474_train.wav"
+  },
+  {
+    "sample_id": 6477,
+    "processing_time": 5.642056489989045,
+    "timestamp": 1774527921.1825545,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_1/b1_06477_train.wav"
+  },
+  {
+    "sample_id": 6475,
+    "processing_time": 7.23790078399179,
+    "timestamp": 1774527921.1825554,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_1/b1_06475_train.wav"
+  },
+  {
+    "sample_id": 6472,
+    "processing_time": 14.763757410997641,
+    "timestamp": 1774527921.1825562,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_1/b1_06472_train.wav"
+  },
+  {
+    "sample_id": 6476,
+    "processing_time": 9.893822551995981,
+    "timestamp": 1774527921.1825566,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_1/b1_06476_train.wav"
+  },
+  {
+    "sample_id": 6480,
+    "processing_time": 4.621318231991609,
+    "timestamp": 1774527921.182557,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_1/b1_06480_train.wav"
+  },
+  {
+    "sample_id": 6478,
+    "processing_time": 6.134451918012928,
+    "timestamp": 1774527921.182558,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_1/b1_06478_train.wav"
+  },
+  {
+    "sample_id": 6481,
+    "processing_time": 6.450234755990095,
+    "timestamp": 1774527921.1825585,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_1/b1_06481_train.wav"
+  },
+  {
+    "sample_id": 6479,
+    "processing_time": 8.748321218008641,
+    "timestamp": 1774527921.182559,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_1/b1_06479_train.wav"
+  },
+  {
+    "sample_id": 6484,
+    "processing_time": 4.660938160988735,
+    "timestamp": 1774527921.1825597,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_1/b1_06484_train.wav"
+  },
+  {
+    "sample_id": 6483,
+    "processing_time": 5.791609019011958,
+    "timestamp": 1774527921.1825602,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_1/b1_06483_train.wav"
+  },
+  {
+    "sample_id": 6482,
+    "processing_time": 13.683506810004474,
+    "timestamp": 1774527921.1825607,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_1/b1_06482_train.wav"
+  },
+  {
+    "sample_id": 6488,
+    "processing_time": 7.0494437140005175,
+    "timestamp": 1774527921.1825616,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_1/b1_06488_train.wav"
+  },
+  {
+    "sample_id": 6485,
+    "processing_time": 12.071104414993897,
+    "timestamp": 1774527953.3310184,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_1/b1_06485_train.wav"
+  },
+  {
+    "sample_id": 6486,
+    "processing_time": 10.346078426999156,
+    "timestamp": 1774527953.331021,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_1/b1_06486_train.wav"
+  },
+  {
+    "sample_id": 6487,
+    "processing_time": 10.297809766998398,
+    "timestamp": 1774527953.3310218,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_1/b1_06487_train.wav"
+  },
+  {
+    "sample_id": 6489,
+    "processing_time": 5.879768175000208,
+    "timestamp": 1774527953.3310225,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_1/b1_06489_train.wav"
+  },
+  {
+    "sample_id": 6492,
+    "processing_time": 4.776737099993625,
+    "timestamp": 1774527953.3310232,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_1/b1_06492_train.wav"
+  },
+  {
+    "sample_id": 6491,
+    "processing_time": 8.667513043008512,
+    "timestamp": 1774527953.3310237,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_1/b1_06491_train.wav"
+  },
+  {
+    "sample_id": 6490,
+    "processing_time": 10.114115421994939,
+    "timestamp": 1774527953.3310244,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_1/b1_06490_train.wav"
+  },
+  {
+    "sample_id": 6495,
+    "processing_time": 5.535265762999188,
+    "timestamp": 1774527953.331025,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_1/b1_06495_train.wav"
+  },
+  {
+    "sample_id": 6494,
+    "processing_time": 6.72919204000209,
+    "timestamp": 1774527953.3310254,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_1/b1_06494_train.wav"
+  },
+  {
+    "sample_id": 6493,
+    "processing_time": 11.249229772991384,
+    "timestamp": 1774527953.3310258,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_1/b1_06493_train.wav"
+  },
+  {
+    "sample_id": 6497,
+    "processing_time": 6.3923956630023895,
+    "timestamp": 1774527953.3310268,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_1/b1_06497_train.wav"
+  },
+  {
+    "sample_id": 6496,
+    "processing_time": 8.426199780005845,
+    "timestamp": 1774527953.3310273,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_1/b1_06496_train.wav"
+  },
+  {
+    "sample_id": 6498,
+    "processing_time": 6.5526025669969385,
+    "timestamp": 1774527953.3310282,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_1/b1_06498_train.wav"
+  },
+  {
+    "sample_id": 6500,
+    "processing_time": 6.267930186993908,
+    "timestamp": 1774527953.3310287,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_1/b1_06500_train.wav"
+  },
+  {
+    "sample_id": 6501,
+    "processing_time": 3.641982796994853,
+    "timestamp": 1774527953.3310292,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06501_train.wav"
+  },
+  {
+    "sample_id": 6503,
+    "processing_time": 3.772280414006673,
+    "timestamp": 1774527953.3310297,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06503_train.wav"
+  },
+  {
+    "sample_id": 6499,
+    "processing_time": 11.268544748003478,
+    "timestamp": 1774527953.3310304,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_1/b1_06499_train.wav"
+  },
+  {
+    "sample_id": 6505,
+    "processing_time": 6.220475024994812,
+    "timestamp": 1774527953.3310313,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06505_train.wav"
+  },
+  {
+    "sample_id": 6506,
+    "processing_time": 4.405890655005351,
+    "timestamp": 1774527953.3310318,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06506_train.wav"
+  },
+  {
+    "sample_id": 6507,
+    "processing_time": 7.853095227997983,
+    "timestamp": 1774527953.3310323,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06507_train.wav"
+  },
+  {
+    "sample_id": 6504,
+    "processing_time": 11.66017176299647,
+    "timestamp": 1774527992.2185068,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06504_train.wav"
+  },
+  {
+    "sample_id": 6509,
+    "processing_time": 8.411275433987612,
+    "timestamp": 1774527992.2185082,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06509_train.wav"
+  },
+  {
+    "sample_id": 6511,
+    "processing_time": 4.227658999006962,
+    "timestamp": 1774527992.2185085,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06511_train.wav"
+  },
+  {
+    "sample_id": 6510,
+    "processing_time": 4.666799104001257,
+    "timestamp": 1774527992.2185087,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06510_train.wav"
+  },
+  {
+    "sample_id": 6512,
+    "processing_time": 3.9777247089950833,
+    "timestamp": 1774527992.218509,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06512_train.wav"
+  },
+  {
+    "sample_id": 6502,
+    "processing_time": 23.644633260992123,
+    "timestamp": 1774527992.2185097,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06502_train.wav"
+  },
+  {
+    "sample_id": 6514,
+    "processing_time": 8.602686828002334,
+    "timestamp": 1774527992.21851,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06514_train.wav"
+  },
+  {
+    "sample_id": 6508,
+    "processing_time": 20.39324157599185,
+    "timestamp": 1774527992.2185102,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06508_train.wav"
+  },
+  {
+    "sample_id": 6516,
+    "processing_time": 6.227950885993778,
+    "timestamp": 1774527992.2185104,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06516_train.wav"
+  },
+  {
+    "sample_id": 6513,
+    "processing_time": 13.138103359000525,
+    "timestamp": 1774527992.2185106,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06513_train.wav"
+  },
+  {
+    "sample_id": 6519,
+    "processing_time": 5.967804138010251,
+    "timestamp": 1774527992.2185109,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06519_train.wav"
+  },
+  {
+    "sample_id": 6517,
+    "processing_time": 8.793742846988607,
+    "timestamp": 1774527992.218511,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06517_train.wav"
+  },
+  {
+    "sample_id": 6515,
+    "processing_time": 16.5477214440034,
+    "timestamp": 1774527992.2185116,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06515_train.wav"
+  },
+  {
+    "sample_id": 6520,
+    "processing_time": 7.99762845299847,
+    "timestamp": 1774527992.2185118,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06520_train.wav"
+  },
+  {
+    "sample_id": 6522,
+    "processing_time": 5.316512637989945,
+    "timestamp": 1774527992.218512,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06522_train.wav"
+  },
+  {
+    "sample_id": 6524,
+    "processing_time": 3.1707065730006434,
+    "timestamp": 1774527992.2185123,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06524_train.wav"
+  },
+  {
+    "sample_id": 6518,
+    "processing_time": 14.708291004993953,
+    "timestamp": 1774527992.2185125,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06518_train.wav"
+  },
+  {
+    "sample_id": 6523,
+    "processing_time": 8.986323556004209,
+    "timestamp": 1774527992.218513,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06523_train.wav"
+  },
+  {
+    "sample_id": 6526,
+    "processing_time": 5.009601700003259,
+    "timestamp": 1774527992.2185135,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06526_train.wav"
+  },
+  {
+    "sample_id": 6521,
+    "processing_time": 15.899323402001755,
+    "timestamp": 1774527992.2185137,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06521_train.wav"
+  },
+  {
+    "sample_id": 6525,
+    "processing_time": 11.92068832500081,
+    "timestamp": 1774528027.4951925,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06525_train.wav"
+  },
+  {
+    "sample_id": 6530,
+    "processing_time": 7.020362757000839,
+    "timestamp": 1774528027.4951942,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06530_train.wav"
+  },
+  {
+    "sample_id": 6529,
+    "processing_time": 11.234931942992262,
+    "timestamp": 1774528027.495195,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06529_train.wav"
+  },
+  {
+    "sample_id": 6527,
+    "processing_time": 15.552222077996703,
+    "timestamp": 1774528027.4951954,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06527_train.wav"
+  },
+  {
+    "sample_id": 6528,
+    "processing_time": 12.528028443994117,
+    "timestamp": 1774528027.4951956,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06528_train.wav"
+  },
+  {
+    "sample_id": 6533,
+    "processing_time": 2.1926438880036585,
+    "timestamp": 1774528027.495196,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06533_train.wav"
+  },
+  {
+    "sample_id": 6531,
+    "processing_time": 10.754740536998725,
+    "timestamp": 1774528027.4951963,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06531_train.wav"
+  },
+  {
+    "sample_id": 6535,
+    "processing_time": 5.572765439996147,
+    "timestamp": 1774528027.4951968,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06535_train.wav"
+  },
+  {
+    "sample_id": 6534,
+    "processing_time": 9.868623312009731,
+    "timestamp": 1774528027.4951973,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06534_train.wav"
+  },
+  {
+    "sample_id": 6538,
+    "processing_time": 6.600253823999083,
+    "timestamp": 1774528027.4951978,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06538_train.wav"
+  },
+  {
+    "sample_id": 6537,
+    "processing_time": 8.956051936998847,
+    "timestamp": 1774528027.4951982,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06537_train.wav"
+  },
+  {
+    "sample_id": 6532,
+    "processing_time": 15.618854443004238,
+    "timestamp": 1774528027.4951987,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06532_train.wav"
+  },
+  {
+    "sample_id": 6536,
+    "processing_time": 12.74316270199779,
+    "timestamp": 1774528027.495199,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06536_train.wav"
+  },
+  {
+    "sample_id": 6539,
+    "processing_time": 6.4739668520051055,
+    "timestamp": 1774528027.4951992,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06539_train.wav"
+  },
+  {
+    "sample_id": 6540,
+    "processing_time": 4.2050372999947285,
+    "timestamp": 1774528027.4951997,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06540_train.wav"
+  },
+  {
+    "sample_id": 6541,
+    "processing_time": 6.60511001899431,
+    "timestamp": 1774528027.4952,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06541_train.wav"
+  },
+  {
+    "sample_id": 6543,
+    "processing_time": 8.170877794997068,
+    "timestamp": 1774528027.4952004,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06543_train.wav"
+  },
+  {
+    "sample_id": 6545,
+    "processing_time": 6.936853167004301,
+    "timestamp": 1774528027.495201,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06545_train.wav"
+  },
+  {
+    "sample_id": 6544,
+    "processing_time": 9.905090397995082,
+    "timestamp": 1774528027.4952016,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06544_train.wav"
+  },
+  {
+    "sample_id": 6548,
+    "processing_time": 2.9944098020059755,
+    "timestamp": 1774528027.4952018,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06548_train.wav"
+  },
+  {
+    "sample_id": 6547,
+    "processing_time": 5.130029442007071,
+    "timestamp": 1774528060.5022688,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06547_train.wav"
+  },
+  {
+    "sample_id": 6551,
+    "processing_time": 2.444839788993704,
+    "timestamp": 1774528060.5022702,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06551_train.wav"
+  },
+  {
+    "sample_id": 6542,
+    "processing_time": 17.205631611010176,
+    "timestamp": 1774528060.502271,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06542_train.wav"
+  },
+  {
+    "sample_id": 6549,
+    "processing_time": 6.5606473259977065,
+    "timestamp": 1774528060.5022714,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06549_train.wav"
+  },
+  {
+    "sample_id": 6550,
+    "processing_time": 8.182310004995088,
+    "timestamp": 1774528060.502272,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06550_train.wav"
+  },
+  {
+    "sample_id": 6546,
+    "processing_time": 15.550129081995692,
+    "timestamp": 1774528060.5022728,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06546_train.wav"
+  },
+  {
+    "sample_id": 6554,
+    "processing_time": 5.75520554499235,
+    "timestamp": 1774528060.5022733,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06554_train.wav"
+  },
+  {
+    "sample_id": 6553,
+    "processing_time": 6.901084482000442,
+    "timestamp": 1774528060.5022738,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06553_train.wav"
+  },
+  {
+    "sample_id": 6552,
+    "processing_time": 11.842219199999818,
+    "timestamp": 1774528060.5022743,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06552_train.wav"
+  },
+  {
+    "sample_id": 6556,
+    "processing_time": 7.213991951008211,
+    "timestamp": 1774528060.5022748,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06556_train.wav"
+  },
+  {
+    "sample_id": 6557,
+    "processing_time": 4.602937246003421,
+    "timestamp": 1774528060.5022755,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06557_train.wav"
+  },
+  {
+    "sample_id": 6558,
+    "processing_time": 4.634934294997947,
+    "timestamp": 1774528060.5022762,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06558_train.wav"
+  },
+  {
+    "sample_id": 6555,
+    "processing_time": 10.657510371995158,
+    "timestamp": 1774528060.5022767,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06555_train.wav"
+  },
+  {
+    "sample_id": 6563,
+    "processing_time": 4.441632136993576,
+    "timestamp": 1774528060.5022771,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06563_train.wav"
+  },
+  {
+    "sample_id": 6559,
+    "processing_time": 8.709158508994733,
+    "timestamp": 1774528060.5022776,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06559_train.wav"
+  },
+  {
+    "sample_id": 6560,
+    "processing_time": 9.7154949340038,
+    "timestamp": 1774528060.502278,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06560_train.wav"
+  },
+  {
+    "sample_id": 6562,
+    "processing_time": 10.706544587010285,
+    "timestamp": 1774528060.5022786,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06562_train.wav"
+  },
+  {
+    "sample_id": 6564,
+    "processing_time": 4.760878966000746,
+    "timestamp": 1774528060.5022793,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06564_train.wav"
+  },
+  {
+    "sample_id": 6561,
+    "processing_time": 12.993134511998505,
+    "timestamp": 1774528060.5022798,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06561_train.wav"
+  },
+  {
+    "sample_id": 6566,
+    "processing_time": 6.48194723900815,
+    "timestamp": 1774528060.5022805,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06566_train.wav"
+  },
+  {
+    "sample_id": 6565,
+    "processing_time": 8.783048987999791,
+    "timestamp": 1774528097.8134558,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06565_train.wav"
+  },
+  {
+    "sample_id": 6569,
+    "processing_time": 4.99796122200496,
+    "timestamp": 1774528097.8134577,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06569_train.wav"
+  },
+  {
+    "sample_id": 6568,
+    "processing_time": 7.615114383006585,
+    "timestamp": 1774528097.8134584,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06568_train.wav"
+  },
+  {
+    "sample_id": 6567,
+    "processing_time": 11.849025440009427,
+    "timestamp": 1774528097.813459,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06567_train.wav"
+  },
+  {
+    "sample_id": 6572,
+    "processing_time": 7.443359935001354,
+    "timestamp": 1774528097.8134594,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06572_train.wav"
+  },
+  {
+    "sample_id": 6574,
+    "processing_time": 4.2101608000084525,
+    "timestamp": 1774528097.8134599,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06574_train.wav"
+  },
+  {
+    "sample_id": 6570,
+    "processing_time": 14.415574176004156,
+    "timestamp": 1774528097.813461,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06570_train.wav"
+  },
+  {
+    "sample_id": 6571,
+    "processing_time": 15.176818902007653,
+    "timestamp": 1774528097.8134615,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06571_train.wav"
+  },
+  {
+    "sample_id": 6575,
+    "processing_time": 7.894043566004257,
+    "timestamp": 1774528097.813462,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06575_train.wav"
+  },
+  {
+    "sample_id": 6577,
+    "processing_time": 3.0134845529973973,
+    "timestamp": 1774528097.8134625,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06577_train.wav"
+  },
+  {
+    "sample_id": 6573,
+    "processing_time": 14.355975934988237,
+    "timestamp": 1774528097.8134634,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06573_train.wav"
+  },
+  {
+    "sample_id": 6581,
+    "processing_time": 4.956482141002198,
+    "timestamp": 1774528097.8134644,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06581_train.wav"
+  },
+  {
+    "sample_id": 6580,
+    "processing_time": 5.410095473998808,
+    "timestamp": 1774528097.8134649,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06580_train.wav"
+  },
+  {
+    "sample_id": 6579,
+    "processing_time": 7.704927402999601,
+    "timestamp": 1774528097.8134656,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06579_train.wav"
+  },
+  {
+    "sample_id": 6578,
+    "processing_time": 12.296332027995959,
+    "timestamp": 1774528097.813466,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06578_train.wav"
+  },
+  {
+    "sample_id": 6576,
+    "processing_time": 19.08763250600896,
+    "timestamp": 1774528097.8134665,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06576_train.wav"
+  },
+  {
+    "sample_id": 6582,
+    "processing_time": 8.797755596009665,
+    "timestamp": 1774528097.813467,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06582_train.wav"
+  },
+  {
+    "sample_id": 6584,
+    "processing_time": 6.571773115996621,
+    "timestamp": 1774528097.8134677,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06584_train.wav"
+  },
+  {
+    "sample_id": 6585,
+    "processing_time": 6.2996765690040775,
+    "timestamp": 1774528097.8134682,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06585_train.wav"
+  },
+  {
+    "sample_id": 6583,
+    "processing_time": 13.810645225006738,
+    "timestamp": 1774528097.8134687,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06583_train.wav"
+  },
+  {
+    "sample_id": 6588,
+    "processing_time": 8.522397516993806,
+    "timestamp": 1774528137.2134907,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06588_train.wav"
+  },
+  {
+    "sample_id": 6586,
+    "processing_time": 10.525761023003724,
+    "timestamp": 1774528137.2134924,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06586_train.wav"
+  },
+  {
+    "sample_id": 6589,
+    "processing_time": 8.88644621000276,
+    "timestamp": 1774528137.213493,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06589_train.wav"
+  },
+  {
+    "sample_id": 6591,
+    "processing_time": 3.9813936199934687,
+    "timestamp": 1774528137.2134936,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06591_train.wav"
+  },
+  {
+    "sample_id": 6590,
+    "processing_time": 8.159363792001386,
+    "timestamp": 1774528137.213494,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06590_train.wav"
+  },
+  {
+    "sample_id": 6587,
+    "processing_time": 14.500195276006707,
+    "timestamp": 1774528137.2134943,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06587_train.wav"
+  },
+  {
+    "sample_id": 6593,
+    "processing_time": 5.278628241998376,
+    "timestamp": 1774528137.2134948,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06593_train.wav"
+  },
+  {
+    "sample_id": 6594,
+    "processing_time": 5.8577488959999755,
+    "timestamp": 1774528137.2134953,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06594_train.wav"
+  },
+  {
+    "sample_id": 6592,
+    "processing_time": 12.593048897993867,
+    "timestamp": 1774528137.2134955,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06592_train.wav"
+  },
+  {
+    "sample_id": 6596,
+    "processing_time": 10.186358936000033,
+    "timestamp": 1774528137.213496,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06596_train.wav"
+  },
+  {
+    "sample_id": 6595,
+    "processing_time": 13.401682581010391,
+    "timestamp": 1774528137.2134967,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06595_train.wav"
+  },
+  {
+    "sample_id": 6599,
+    "processing_time": 6.870708761998685,
+    "timestamp": 1774528137.213497,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06599_train.wav"
+  },
+  {
+    "sample_id": 6597,
+    "processing_time": 11.592248433997156,
+    "timestamp": 1774528137.2134974,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06597_train.wav"
+  },
+  {
+    "sample_id": 6598,
+    "processing_time": 10.876342500996543,
+    "timestamp": 1774528137.213498,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06598_train.wav"
+  },
+  {
+    "sample_id": 6600,
+    "processing_time": 7.805542014000821,
+    "timestamp": 1774528137.2134986,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06600_train.wav"
+  },
+  {
+    "sample_id": 6603,
+    "processing_time": 4.365436934996978,
+    "timestamp": 1774528137.2134988,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06603_train.wav"
+  },
+  {
+    "sample_id": 6604,
+    "processing_time": 8.164378065994242,
+    "timestamp": 1774528137.2134993,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06604_train.wav"
+  },
+  {
+    "sample_id": 6605,
+    "processing_time": 8.743635860009817,
+    "timestamp": 1774528137.2135,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06605_train.wav"
+  },
+  {
+    "sample_id": 6606,
+    "processing_time": 10.022304768994218,
+    "timestamp": 1774528137.2135005,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06606_train.wav"
+  },
+  {
+    "sample_id": 6602,
+    "processing_time": 15.440247592996457,
+    "timestamp": 1774528137.213501,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06602_train.wav"
+  },
+  {
+    "sample_id": 6601,
+    "processing_time": 20.266573436005274,
+    "timestamp": 1774528178.6330755,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06601_train.wav"
+  },
+  {
+    "sample_id": 6607,
+    "processing_time": 9.32213782799954,
+    "timestamp": 1774528178.633077,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06607_train.wav"
+  },
+  {
+    "sample_id": 6609,
+    "processing_time": 7.923572429994238,
+    "timestamp": 1774528178.6330776,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06609_train.wav"
+  },
+  {
+    "sample_id": 6612,
+    "processing_time": 4.530424062002567,
+    "timestamp": 1774528178.633078,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06612_train.wav"
+  },
+  {
+    "sample_id": 6611,
+    "processing_time": 5.4132891640038,
+    "timestamp": 1774528178.6330786,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06611_train.wav"
+  },
+  {
+    "sample_id": 6608,
+    "processing_time": 13.668548772009672,
+    "timestamp": 1774528178.6330793,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06608_train.wav"
+  },
+  {
+    "sample_id": 6614,
+    "processing_time": 3.370034099003533,
+    "timestamp": 1774528178.6330798,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06614_train.wav"
+  },
+  {
+    "sample_id": 6610,
+    "processing_time": 15.230489256005967,
+    "timestamp": 1774528178.63308,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06610_train.wav"
+  },
+  {
+    "sample_id": 6613,
+    "processing_time": 11.153626333005377,
+    "timestamp": 1774528178.6330807,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06613_train.wav"
+  },
+  {
+    "sample_id": 6615,
+    "processing_time": 11.133874250997906,
+    "timestamp": 1774528178.6330814,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06615_train.wav"
+  },
+  {
+    "sample_id": 6616,
+    "processing_time": 9.14631722100603,
+    "timestamp": 1774528178.633082,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06616_train.wav"
+  },
+  {
+    "sample_id": 6617,
+    "processing_time": 11.253463375003776,
+    "timestamp": 1774528178.6330822,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06617_train.wav"
+  },
+  {
+    "sample_id": 6618,
+    "processing_time": 10.120010972008458,
+    "timestamp": 1774528178.6330826,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06618_train.wav"
+  },
+  {
+    "sample_id": 6619,
+    "processing_time": 8.987520052003674,
+    "timestamp": 1774528178.633083,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06619_train.wav"
+  },
+  {
+    "sample_id": 6622,
+    "processing_time": 9.449595872007194,
+    "timestamp": 1774528178.6330833,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06622_train.wav"
+  },
+  {
+    "sample_id": 6624,
+    "processing_time": 7.873266191003495,
+    "timestamp": 1774528178.6330838,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06624_train.wav"
+  },
+  {
+    "sample_id": 6621,
+    "processing_time": 15.677418142004171,
+    "timestamp": 1774528178.6330843,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06621_train.wav"
+  },
+  {
+    "sample_id": 6620,
+    "processing_time": 19.520904248012812,
+    "timestamp": 1774528178.633085,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06620_train.wav"
+  },
+  {
+    "sample_id": 6623,
+    "processing_time": 14.947714080990409,
+    "timestamp": 1774528178.6330853,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06623_train.wav"
+  },
+  {
+    "sample_id": 6625,
+    "processing_time": 8.380316513997968,
+    "timestamp": 1774528178.6330857,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06625_train.wav"
+  },
+  {
+    "sample_id": 6626,
+    "processing_time": 6.547115061010118,
+    "timestamp": 1774528214.7694802,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06626_train.wav"
+  },
+  {
+    "sample_id": 6628,
+    "processing_time": 7.19039411500853,
+    "timestamp": 1774528214.7694817,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06628_train.wav"
+  },
+  {
+    "sample_id": 6629,
+    "processing_time": 7.318968624997069,
+    "timestamp": 1774528214.7694821,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06629_train.wav"
+  },
+  {
+    "sample_id": 6627,
+    "processing_time": 12.595470845000818,
+    "timestamp": 1774528214.7694826,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06627_train.wav"
+  },
+  {
+    "sample_id": 6631,
+    "processing_time": 8.576046514994232,
+    "timestamp": 1774528214.769483,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06631_train.wav"
+  },
+  {
+    "sample_id": 6630,
+    "processing_time": 11.127019594001467,
+    "timestamp": 1774528214.7694836,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06630_train.wav"
+  },
+  {
+    "sample_id": 6633,
+    "processing_time": 7.438909712000168,
+    "timestamp": 1774528214.769484,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06633_train.wav"
+  },
+  {
+    "sample_id": 6634,
+    "processing_time": 6.96994403199642,
+    "timestamp": 1774528214.7694843,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06634_train.wav"
+  },
+  {
+    "sample_id": 6636,
+    "processing_time": 7.234872475994052,
+    "timestamp": 1774528214.7694848,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06636_train.wav"
+  },
+  {
+    "sample_id": 6638,
+    "processing_time": 4.413995305003482,
+    "timestamp": 1774528214.7694852,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06638_train.wav"
+  },
+  {
+    "sample_id": 6637,
+    "processing_time": 5.868685908993939,
+    "timestamp": 1774528214.7694857,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06637_train.wav"
+  },
+  {
+    "sample_id": 6635,
+    "processing_time": 12.833165920994361,
+    "timestamp": 1774528214.7694862,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06635_train.wav"
+  },
+  {
+    "sample_id": 6639,
+    "processing_time": 6.7113766399997985,
+    "timestamp": 1774528214.7694867,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06639_train.wav"
+  },
+  {
+    "sample_id": 6632,
+    "processing_time": 20.694187682005577,
+    "timestamp": 1774528214.7694871,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06632_train.wav"
+  },
+  {
+    "sample_id": 6640,
+    "processing_time": 7.531675389996963,
+    "timestamp": 1774528214.7694876,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06640_train.wav"
+  },
+  {
+    "sample_id": 6643,
+    "processing_time": 5.112010320997797,
+    "timestamp": 1774528214.7694879,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06643_train.wav"
+  },
+  {
+    "sample_id": 6645,
+    "processing_time": 4.536107491003349,
+    "timestamp": 1774528214.7694883,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06645_train.wav"
+  },
+  {
+    "sample_id": 6642,
+    "processing_time": 9.403424677002477,
+    "timestamp": 1774528214.769489,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06642_train.wav"
+  },
+  {
+    "sample_id": 6641,
+    "processing_time": 14.962688911997247,
+    "timestamp": 1774528214.7694895,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06641_train.wav"
+  },
+  {
+    "sample_id": 6644,
+    "processing_time": 9.415487238002243,
+    "timestamp": 1774528214.76949,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06644_train.wav"
+  },
+  {
+    "sample_id": 6648,
+    "processing_time": 5.5299199580040295,
+    "timestamp": 1774528248.7400217,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06648_train.wav"
+  },
+  {
+    "sample_id": 6646,
+    "processing_time": 10.102564998000162,
+    "timestamp": 1774528248.7400231,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06646_train.wav"
+  },
+  {
+    "sample_id": 6647,
+    "processing_time": 9.452319129006355,
+    "timestamp": 1774528248.7400236,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06647_train.wav"
+  },
+  {
+    "sample_id": 6650,
+    "processing_time": 7.398884148002253,
+    "timestamp": 1774528248.7400239,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06650_train.wav"
+  },
+  {
+    "sample_id": 6651,
+    "processing_time": 5.751441366999643,
+    "timestamp": 1774528248.7400243,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06651_train.wav"
+  },
+  {
+    "sample_id": 6649,
+    "processing_time": 9.615428261997295,
+    "timestamp": 1774528248.7400248,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06649_train.wav"
+  },
+  {
+    "sample_id": 6652,
+    "processing_time": 6.765428784987307,
+    "timestamp": 1774528248.740025,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06652_train.wav"
+  },
+  {
+    "sample_id": 6655,
+    "processing_time": 5.8918562040053075,
+    "timestamp": 1774528248.7400253,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06655_train.wav"
+  },
+  {
+    "sample_id": 6653,
+    "processing_time": 9.32806348199665,
+    "timestamp": 1774528248.7400255,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06653_train.wav"
+  },
+  {
+    "sample_id": 6654,
+    "processing_time": 9.450289690998034,
+    "timestamp": 1774528248.7400258,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06654_train.wav"
+  },
+  {
+    "sample_id": 6660,
+    "processing_time": 3.587421477990574,
+    "timestamp": 1774528248.7400265,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06660_train.wav"
+  },
+  {
+    "sample_id": 6656,
+    "processing_time": 12.28335844600224,
+    "timestamp": 1774528248.740027,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06656_train.wav"
+  },
+  {
+    "sample_id": 6658,
+    "processing_time": 7.160948789009126,
+    "timestamp": 1774528248.7400272,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06658_train.wav"
+  },
+  {
+    "sample_id": 6659,
+    "processing_time": 9.563291423997725,
+    "timestamp": 1774528248.7400274,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06659_train.wav"
+  },
+  {
+    "sample_id": 6657,
+    "processing_time": 14.728537660004804,
+    "timestamp": 1774528248.7400277,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06657_train.wav"
+  },
+  {
+    "sample_id": 6661,
+    "processing_time": 6.553062355000293,
+    "timestamp": 1774528248.740028,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06661_train.wav"
+  },
+  {
+    "sample_id": 6664,
+    "processing_time": 4.750548563999473,
+    "timestamp": 1774528248.7400284,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06664_train.wav"
+  },
+  {
+    "sample_id": 6662,
+    "processing_time": 8.030391683001653,
+    "timestamp": 1774528248.7400286,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06662_train.wav"
+  },
+  {
+    "sample_id": 6667,
+    "processing_time": 3.351870297003188,
+    "timestamp": 1774528248.7400289,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06667_train.wav"
+  },
+  {
+    "sample_id": 6666,
+    "processing_time": 5.636691976003931,
+    "timestamp": 1774528248.7400293,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06666_train.wav"
+  },
+  {
+    "sample_id": 6663,
+    "processing_time": 12.248606637993362,
+    "timestamp": 1774528285.5357149,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06663_train.wav"
+  },
+  {
+    "sample_id": 6669,
+    "processing_time": 4.437356505004573,
+    "timestamp": 1774528285.5357168,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06669_train.wav"
+  },
+  {
+    "sample_id": 6670,
+    "processing_time": 5.428321314000641,
+    "timestamp": 1774528285.5357177,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06670_train.wav"
+  },
+  {
+    "sample_id": 6668,
+    "processing_time": 9.172893657989334,
+    "timestamp": 1774528285.5357182,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06668_train.wav"
+  },
+  {
+    "sample_id": 6665,
+    "processing_time": 15.153909357002703,
+    "timestamp": 1774528285.5357187,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06665_train.wav"
+  },
+  {
+    "sample_id": 6674,
+    "processing_time": 6.015330039997934,
+    "timestamp": 1774528285.5357194,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06674_train.wav"
+  },
+  {
+    "sample_id": 6671,
+    "processing_time": 11.34797132400854,
+    "timestamp": 1774528285.5357199,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06671_train.wav"
+  },
+  {
+    "sample_id": 6673,
+    "processing_time": 6.947495850996347,
+    "timestamp": 1774528285.5357203,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06673_train.wav"
+  },
+  {
+    "sample_id": 6675,
+    "processing_time": 7.63488193199737,
+    "timestamp": 1774528285.535721,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06675_train.wav"
+  },
+  {
+    "sample_id": 6672,
+    "processing_time": 12.148869882003055,
+    "timestamp": 1774528285.5357215,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06672_train.wav"
+  },
+  {
+    "sample_id": 6677,
+    "processing_time": 4.478759321005782,
+    "timestamp": 1774528285.535722,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06677_train.wav"
+  },
+  {
+    "sample_id": 6679,
+    "processing_time": 5.7969784419983625,
+    "timestamp": 1774528285.5357227,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06679_train.wav"
+  },
+  {
+    "sample_id": 6676,
+    "processing_time": 13.432169192994479,
+    "timestamp": 1774528285.535723,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06676_train.wav"
+  },
+  {
+    "sample_id": 6682,
+    "processing_time": 5.562945134995971,
+    "timestamp": 1774528285.5357234,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06682_train.wav"
+  },
+  {
+    "sample_id": 6680,
+    "processing_time": 11.1700487860071,
+    "timestamp": 1774528285.535724,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06680_train.wav"
+  },
+  {
+    "sample_id": 6681,
+    "processing_time": 12.086364539994975,
+    "timestamp": 1774528285.5357246,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06681_train.wav"
+  },
+  {
+    "sample_id": 6678,
+    "processing_time": 17.04056972800754,
+    "timestamp": 1774528285.535725,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06678_train.wav"
+  },
+  {
+    "sample_id": 6684,
+    "processing_time": 6.552779289995669,
+    "timestamp": 1774528285.5357258,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06684_train.wav"
+  },
+  {
+    "sample_id": 6685,
+    "processing_time": 6.231851172997267,
+    "timestamp": 1774528285.5357263,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06685_train.wav"
+  },
+  {
+    "sample_id": 6687,
+    "processing_time": 6.539914608001709,
+    "timestamp": 1774528285.5357268,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06687_train.wav"
+  },
+  {
+    "sample_id": 6683,
+    "processing_time": 14.450414773993543,
+    "timestamp": 1774528324.8546762,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06683_train.wav"
+  },
+  {
+    "sample_id": 6688,
+    "processing_time": 7.683736966995639,
+    "timestamp": 1774528324.8546786,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06688_train.wav"
+  },
+  {
+    "sample_id": 6686,
+    "processing_time": 12.80745742599538,
+    "timestamp": 1774528324.8546796,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06686_train.wav"
+  },
+  {
+    "sample_id": 6689,
+    "processing_time": 8.782156578992726,
+    "timestamp": 1774528324.85468,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06689_train.wav"
+  },
+  {
+    "sample_id": 6690,
+    "processing_time": 8.567228961997898,
+    "timestamp": 1774528324.8546805,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06690_train.wav"
+  },
+  {
+    "sample_id": 6692,
+    "processing_time": 5.622120127998642,
+    "timestamp": 1774528324.854681,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06692_train.wav"
+  },
+  {
+    "sample_id": 6694,
+    "processing_time": 7.743306172997109,
+    "timestamp": 1774528324.8546815,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06694_train.wav"
+  },
+  {
+    "sample_id": 6691,
+    "processing_time": 13.729715591005515,
+    "timestamp": 1774528324.8546822,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06691_train.wav"
+  },
+  {
+    "sample_id": 6696,
+    "processing_time": 7.315695315002813,
+    "timestamp": 1774528324.8546827,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06696_train.wav"
+  },
+  {
+    "sample_id": 6693,
+    "processing_time": 13.14936859899899,
+    "timestamp": 1774528324.8546832,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06693_train.wav"
+  },
+  {
+    "sample_id": 6695,
+    "processing_time": 12.162602930999128,
+    "timestamp": 1774528324.8546839,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06695_train.wav"
+  },
+  {
+    "sample_id": 6699,
+    "processing_time": 3.954281740996521,
+    "timestamp": 1774528324.8546844,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06699_train.wav"
+  },
+  {
+    "sample_id": 6697,
+    "processing_time": 10.534438652000972,
+    "timestamp": 1774528324.8546848,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06697_train.wav"
+  },
+  {
+    "sample_id": 6701,
+    "processing_time": 5.4408622390037635,
+    "timestamp": 1774528324.8546855,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06701_train.wav"
+  },
+  {
+    "sample_id": 6702,
+    "processing_time": 4.05097987499903,
+    "timestamp": 1774528324.854686,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06702_train.wav"
+  },
+  {
+    "sample_id": 6703,
+    "processing_time": 4.118909392011119,
+    "timestamp": 1774528324.8546865,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06703_train.wav"
+  },
+  {
+    "sample_id": 6700,
+    "processing_time": 13.923330307996366,
+    "timestamp": 1774528324.854687,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06700_train.wav"
+  },
+  {
+    "sample_id": 6704,
+    "processing_time": 7.556503388012061,
+    "timestamp": 1774528324.8546875,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06704_train.wav"
+  },
+  {
+    "sample_id": 6706,
+    "processing_time": 6.584602546994574,
+    "timestamp": 1774528324.854688,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06706_train.wav"
+  },
+  {
+    "sample_id": 6707,
+    "processing_time": 5.722718826000346,
+    "timestamp": 1774528324.8546884,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06707_train.wav"
+  },
+  {
+    "sample_id": 6709,
+    "processing_time": 3.8426168269943446,
+    "timestamp": 1774528354.7442026,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06709_train.wav"
+  },
+  {
+    "sample_id": 6708,
+    "processing_time": 6.418176153994864,
+    "timestamp": 1774528354.7442043,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06708_train.wav"
+  },
+  {
+    "sample_id": 6698,
+    "processing_time": 25.07469024400052,
+    "timestamp": 1774528354.7442048,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06698_train.wav"
+  },
+  {
+    "sample_id": 6705,
+    "processing_time": 15.45283145699068,
+    "timestamp": 1774528354.7442052,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06705_train.wav"
+  },
+  {
+    "sample_id": 6711,
+    "processing_time": 4.6290395819960395,
+    "timestamp": 1774528354.7442057,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06711_train.wav"
+  },
+  {
+    "sample_id": 6710,
+    "processing_time": 6.341226910997648,
+    "timestamp": 1774528354.7442064,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06710_train.wav"
+  },
+  {
+    "sample_id": 6715,
+    "processing_time": 3.4487100609985646,
+    "timestamp": 1774528354.744207,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06715_train.wav"
+  },
+  {
+    "sample_id": 6714,
+    "processing_time": 6.285936735992436,
+    "timestamp": 1774528354.7442071,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06714_train.wav"
+  },
+  {
+    "sample_id": 6713,
+    "processing_time": 6.812612951995106,
+    "timestamp": 1774528354.7442076,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06713_train.wav"
+  },
+  {
+    "sample_id": 6712,
+    "processing_time": 12.224838020003517,
+    "timestamp": 1774528354.744208,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06712_train.wav"
+  },
+  {
+    "sample_id": 6716,
+    "processing_time": 8.323339200011105,
+    "timestamp": 1774528354.7442086,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06716_train.wav"
+  },
+  {
+    "sample_id": 6717,
+    "processing_time": 5.15272825100692,
+    "timestamp": 1774528354.744209,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06717_train.wav"
+  },
+  {
+    "sample_id": 6720,
+    "processing_time": 3.37722782799392,
+    "timestamp": 1774528354.7442098,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06720_train.wav"
+  },
+  {
+    "sample_id": 6718,
+    "processing_time": 7.66082992599695,
+    "timestamp": 1774528354.7442102,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06718_train.wav"
+  },
+  {
+    "sample_id": 6722,
+    "processing_time": 4.105768442997942,
+    "timestamp": 1774528354.7442105,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06722_train.wav"
+  },
+  {
+    "sample_id": 6725,
+    "processing_time": 4.861026180005865,
+    "timestamp": 1774528354.744211,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06725_train.wav"
+  },
+  {
+    "sample_id": 6721,
+    "processing_time": 10.080758170995978,
+    "timestamp": 1774528354.7442114,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06721_train.wav"
+  },
+  {
+    "sample_id": 6719,
+    "processing_time": 14.82395933000953,
+    "timestamp": 1774528354.744212,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06719_train.wav"
+  },
+  {
+    "sample_id": 6724,
+    "processing_time": 7.288044646003982,
+    "timestamp": 1774528354.7442124,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06724_train.wav"
+  },
+  {
+    "sample_id": 6723,
+    "processing_time": 11.614109628004371,
+    "timestamp": 1774528354.744213,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06723_train.wav"
+  },
+  {
+    "sample_id": 6726,
+    "processing_time": 5.892922263010405,
+    "timestamp": 1774528387.713378,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06726_train.wav"
+  },
+  {
+    "sample_id": 6729,
+    "processing_time": 5.040494601009414,
+    "timestamp": 1774528387.7133799,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06729_train.wav"
+  },
+  {
+    "sample_id": 6727,
+    "processing_time": 6.956919379008468,
+    "timestamp": 1774528387.7133803,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06727_train.wav"
+  },
+  {
+    "sample_id": 6728,
+    "processing_time": 10.457750387999113,
+    "timestamp": 1774528387.7133808,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06728_train.wav"
+  },
+  {
+    "sample_id": 6733,
+    "processing_time": 4.46134219400119,
+    "timestamp": 1774528387.7133813,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06733_train.wav"
+  },
+  {
+    "sample_id": 6730,
+    "processing_time": 8.820452479994856,
+    "timestamp": 1774528387.7133822,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06730_train.wav"
+  },
+  {
+    "sample_id": 6731,
+    "processing_time": 9.242040343000554,
+    "timestamp": 1774528387.7133827,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06731_train.wav"
+  },
+  {
+    "sample_id": 6732,
+    "processing_time": 11.659987538005225,
+    "timestamp": 1774528387.713383,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06732_train.wav"
+  },
+  {
+    "sample_id": 6736,
+    "processing_time": 4.240811119001592,
+    "timestamp": 1774528387.7133834,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06736_train.wav"
+  },
+  {
+    "sample_id": 6735,
+    "processing_time": 6.9076762329932535,
+    "timestamp": 1774528387.7133842,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06735_train.wav"
+  },
+  {
+    "sample_id": 6737,
+    "processing_time": 7.304710279000574,
+    "timestamp": 1774528387.7133846,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06737_train.wav"
+  },
+  {
+    "sample_id": 6734,
+    "processing_time": 12.30314164700394,
+    "timestamp": 1774528387.713385,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06734_train.wav"
+  },
+  {
+    "sample_id": 6739,
+    "processing_time": 8.050621117989067,
+    "timestamp": 1774528387.7133858,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06739_train.wav"
+  },
+  {
+    "sample_id": 6741,
+    "processing_time": 6.590354528001626,
+    "timestamp": 1774528387.713386,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06741_train.wav"
+  },
+  {
+    "sample_id": 6740,
+    "processing_time": 12.029288233010448,
+    "timestamp": 1774528387.7133865,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06740_train.wav"
+  },
+  {
+    "sample_id": 6742,
+    "processing_time": 8.015474226005608,
+    "timestamp": 1774528387.713387,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06742_train.wav"
+  },
+  {
+    "sample_id": 6738,
+    "processing_time": 14.397833347000415,
+    "timestamp": 1774528387.7133873,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06738_train.wav"
+  },
+  {
+    "sample_id": 6744,
+    "processing_time": 5.3455405499989865,
+    "timestamp": 1774528387.7133877,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06744_train.wav"
+  },
+  {
+    "sample_id": 6743,
+    "processing_time": 8.500784518008004,
+    "timestamp": 1774528387.7133882,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06743_train.wav"
+  },
+  {
+    "sample_id": 6745,
+    "processing_time": 6.2014081699890085,
+    "timestamp": 1774528387.7133884,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06745_train.wav"
+  },
+  {
+    "sample_id": 6748,
+    "processing_time": 4.43797514300968,
+    "timestamp": 1774528422.9545116,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06748_train.wav"
+  },
+  {
+    "sample_id": 6751,
+    "processing_time": 3.7742667169950437,
+    "timestamp": 1774528422.9545143,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06751_train.wav"
+  },
+  {
+    "sample_id": 6749,
+    "processing_time": 8.762988877002499,
+    "timestamp": 1774528422.9545147,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06749_train.wav"
+  },
+  {
+    "sample_id": 6750,
+    "processing_time": 7.309834583997144,
+    "timestamp": 1774528422.9545155,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06750_train.wav"
+  },
+  {
+    "sample_id": 6747,
+    "processing_time": 13.321763289000955,
+    "timestamp": 1774528422.954516,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06747_train.wav"
+  },
+  {
+    "sample_id": 6753,
+    "processing_time": 4.083443199997419,
+    "timestamp": 1774528422.9545166,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06753_train.wav"
+  },
+  {
+    "sample_id": 6746,
+    "processing_time": 17.14671263800119,
+    "timestamp": 1774528422.9545174,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06746_train.wav"
+  },
+  {
+    "sample_id": 6752,
+    "processing_time": 8.123332315008156,
+    "timestamp": 1774528422.9545178,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06752_train.wav"
+  },
+  {
+    "sample_id": 6754,
+    "processing_time": 6.8200693980033975,
+    "timestamp": 1774528422.9545183,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06754_train.wav"
+  },
+  {
+    "sample_id": 6756,
+    "processing_time": 6.919256978988415,
+    "timestamp": 1774528422.954519,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06756_train.wav"
+  },
+  {
+    "sample_id": 6755,
+    "processing_time": 10.194896932007396,
+    "timestamp": 1774528422.9545195,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06755_train.wav"
+  },
+  {
+    "sample_id": 6757,
+    "processing_time": 8.266022632000386,
+    "timestamp": 1774528422.9545205,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06757_train.wav"
+  },
+  {
+    "sample_id": 6759,
+    "processing_time": 6.476302109003882,
+    "timestamp": 1774528422.954521,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06759_train.wav"
+  },
+  {
+    "sample_id": 6758,
+    "processing_time": 9.805175211993628,
+    "timestamp": 1774528422.9545217,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06758_train.wav"
+  },
+  {
+    "sample_id": 6760,
+    "processing_time": 6.638459674999467,
+    "timestamp": 1774528422.9545221,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06760_train.wav"
+  },
+  {
+    "sample_id": 6764,
+    "processing_time": 3.6189856540004257,
+    "timestamp": 1774528422.9545226,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06764_train.wav"
+  },
+  {
+    "sample_id": 6761,
+    "processing_time": 9.837593471995206,
+    "timestamp": 1774528422.954523,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06761_train.wav"
+  },
+  {
+    "sample_id": 6765,
+    "processing_time": 7.2459452979965135,
+    "timestamp": 1774528422.9545236,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06765_train.wav"
+  },
+  {
+    "sample_id": 6763,
+    "processing_time": 11.274409726000158,
+    "timestamp": 1774528422.9545245,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06763_train.wav"
+  },
+  {
+    "sample_id": 6766,
+    "processing_time": 7.164078717993107,
+    "timestamp": 1774528422.954525,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06766_train.wav"
+  },
+  {
+    "sample_id": 6762,
+    "processing_time": 15.522941093993722,
+    "timestamp": 1774528456.1821764,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06762_train.wav"
+  },
+  {
+    "sample_id": 6769,
+    "processing_time": 6.766438505001133,
+    "timestamp": 1774528456.1821783,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06769_train.wav"
+  },
+  {
+    "sample_id": 6770,
+    "processing_time": 7.079997948007076,
+    "timestamp": 1774528456.1821787,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06770_train.wav"
+  },
+  {
+    "sample_id": 6772,
+    "processing_time": 3.7111152989964467,
+    "timestamp": 1774528456.1821792,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06772_train.wav"
+  },
+  {
+    "sample_id": 6767,
+    "processing_time": 17.696257101008086,
+    "timestamp": 1774528456.18218,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06767_train.wav"
+  },
+  {
+    "sample_id": 6768,
+    "processing_time": 14.95038140899851,
+    "timestamp": 1774528456.1821804,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06768_train.wav"
+  },
+  {
+    "sample_id": 6771,
+    "processing_time": 11.596587447987986,
+    "timestamp": 1774528456.182181,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06771_train.wav"
+  },
+  {
+    "sample_id": 6773,
+    "processing_time": 5.862634363002144,
+    "timestamp": 1774528456.1821811,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06773_train.wav"
+  },
+  {
+    "sample_id": 6774,
+    "processing_time": 7.45592320500873,
+    "timestamp": 1774528456.1821816,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06774_train.wav"
+  },
+  {
+    "sample_id": 6775,
+    "processing_time": 4.865664390003076,
+    "timestamp": 1774528456.1821818,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06775_train.wav"
+  },
+  {
+    "sample_id": 6780,
+    "processing_time": 4.8353803909994895,
+    "timestamp": 1774528456.1821823,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06780_train.wav"
+  },
+  {
+    "sample_id": 6777,
+    "processing_time": 9.090394031998585,
+    "timestamp": 1774528456.182183,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06777_train.wav"
+  },
+  {
+    "sample_id": 6779,
+    "processing_time": 5.78928362300212,
+    "timestamp": 1774528456.1821833,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06779_train.wav"
+  },
+  {
+    "sample_id": 6776,
+    "processing_time": 11.4985109679983,
+    "timestamp": 1774528456.1821837,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06776_train.wav"
+  },
+  {
+    "sample_id": 6778,
+    "processing_time": 13.965371430007508,
+    "timestamp": 1774528456.182184,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06778_train.wav"
+  },
+  {
+    "sample_id": 6782,
+    "processing_time": 5.8755629760125885,
+    "timestamp": 1774528456.1821845,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06782_train.wav"
+  },
+  {
+    "sample_id": 6783,
+    "processing_time": 6.869649091997417,
+    "timestamp": 1774528456.1821847,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06783_train.wav"
+  },
+  {
+    "sample_id": 6784,
+    "processing_time": 7.523041210995871,
+    "timestamp": 1774528456.1821854,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06784_train.wav"
+  },
+  {
+    "sample_id": 6781,
+    "processing_time": 11.088969482996617,
+    "timestamp": 1774528456.182186,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06781_train.wav"
+  },
+  {
+    "sample_id": 6785,
+    "processing_time": 5.652587342003244,
+    "timestamp": 1774528456.1821861,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06785_train.wav"
+  },
+  {
+    "sample_id": 6786,
+    "processing_time": 6.550759899997502,
+    "timestamp": 1774528484.0086374,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06786_train.wav"
+  },
+  {
+    "sample_id": 6787,
+    "processing_time": 5.472874173996388,
+    "timestamp": 1774528484.0086393,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06787_train.wav"
+  },
+  {
+    "sample_id": 6788,
+    "processing_time": 4.501256467992789,
+    "timestamp": 1774528484.0086398,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06788_train.wav"
+  },
+  {
+    "sample_id": 6790,
+    "processing_time": 4.7942100429936545,
+    "timestamp": 1774528484.0086403,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06790_train.wav"
+  },
+  {
+    "sample_id": 6789,
+    "processing_time": 8.404908328011516,
+    "timestamp": 1774528484.008641,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06789_train.wav"
+  },
+  {
+    "sample_id": 6792,
+    "processing_time": 7.453002180001931,
+    "timestamp": 1774528484.0086415,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06792_train.wav"
+  },
+  {
+    "sample_id": 6793,
+    "processing_time": 6.0765458660025615,
+    "timestamp": 1774528484.008642,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06793_train.wav"
+  },
+  {
+    "sample_id": 6794,
+    "processing_time": 7.538086792992544,
+    "timestamp": 1774528484.0086422,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06794_train.wav"
+  },
+  {
+    "sample_id": 6795,
+    "processing_time": 6.021922789004748,
+    "timestamp": 1774528484.008643,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06795_train.wav"
+  },
+  {
+    "sample_id": 6791,
+    "processing_time": 13.026796132995514,
+    "timestamp": 1774528484.0086434,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06791_train.wav"
+  },
+  {
+    "sample_id": 6796,
+    "processing_time": 7.70454095499008,
+    "timestamp": 1774528484.0086439,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06796_train.wav"
+  },
+  {
+    "sample_id": 6799,
+    "processing_time": 3.4192967760027386,
+    "timestamp": 1774528484.008644,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06799_train.wav"
+  },
+  {
+    "sample_id": 6798,
+    "processing_time": 7.031855038003414,
+    "timestamp": 1774528484.0086446,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06798_train.wav"
+  },
+  {
+    "sample_id": 6801,
+    "processing_time": 5.05184362300497,
+    "timestamp": 1774528484.008645,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06801_train.wav"
+  },
+  {
+    "sample_id": 6802,
+    "processing_time": 4.9309689110086765,
+    "timestamp": 1774528484.0086455,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06802_train.wav"
+  },
+  {
+    "sample_id": 6800,
+    "processing_time": 9.097814159002155,
+    "timestamp": 1774528484.0086458,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06800_train.wav"
+  },
+  {
+    "sample_id": 6803,
+    "processing_time": 3.9107453680044273,
+    "timestamp": 1774528484.0086467,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06803_train.wav"
+  },
+  {
+    "sample_id": 6797,
+    "processing_time": 14.947061760001816,
+    "timestamp": 1774528484.0086472,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06797_train.wav"
+  },
+  {
+    "sample_id": 6804,
+    "processing_time": 3.6499794100091094,
+    "timestamp": 1774528484.0086477,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06804_train.wav"
+  },
+  {
+    "sample_id": 6808,
+    "processing_time": 3.0733336609991966,
+    "timestamp": 1774528484.008648,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06808_train.wav"
+  },
+  {
+    "sample_id": 6807,
+    "processing_time": 9.137555740002426,
+    "timestamp": 1774528521.093253,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06807_train.wav"
+  },
+  {
+    "sample_id": 6805,
+    "processing_time": 11.167509824997978,
+    "timestamp": 1774528521.0932546,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06805_train.wav"
+  },
+  {
+    "sample_id": 6809,
+    "processing_time": 9.888706690995605,
+    "timestamp": 1774528521.0932555,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06809_train.wav"
+  },
+  {
+    "sample_id": 6812,
+    "processing_time": 2.6784141550015192,
+    "timestamp": 1774528521.093256,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06812_train.wav"
+  },
+  {
+    "sample_id": 6806,
+    "processing_time": 14.364785352008766,
+    "timestamp": 1774528521.0932565,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06806_train.wav"
+  },
+  {
+    "sample_id": 6810,
+    "processing_time": 12.99496231599187,
+    "timestamp": 1774528521.0932572,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06810_train.wav"
+  },
+  {
+    "sample_id": 6814,
+    "processing_time": 5.78391329999431,
+    "timestamp": 1774528521.0932574,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06814_train.wav"
+  },
+  {
+    "sample_id": 6813,
+    "processing_time": 10.09531207299733,
+    "timestamp": 1774528521.093258,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06813_train.wav"
+  },
+  {
+    "sample_id": 6815,
+    "processing_time": 9.940772125992225,
+    "timestamp": 1774528521.0932589,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06815_train.wav"
+  },
+  {
+    "sample_id": 6816,
+    "processing_time": 7.737583007998182,
+    "timestamp": 1774528521.0932593,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06816_train.wav"
+  },
+  {
+    "sample_id": 6811,
+    "processing_time": 15.71602137600712,
+    "timestamp": 1774528521.0932598,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06811_train.wav"
+  },
+  {
+    "sample_id": 6818,
+    "processing_time": 3.712331821996486,
+    "timestamp": 1774528521.0932603,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06818_train.wav"
+  },
+  {
+    "sample_id": 6817,
+    "processing_time": 7.254584017005982,
+    "timestamp": 1774528521.093261,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06817_train.wav"
+  },
+  {
+    "sample_id": 6820,
+    "processing_time": 5.03055069000402,
+    "timestamp": 1774528521.0932615,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06820_train.wav"
+  },
+  {
+    "sample_id": 6823,
+    "processing_time": 6.6285642700095195,
+    "timestamp": 1774528521.0932622,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06823_train.wav"
+  },
+  {
+    "sample_id": 6822,
+    "processing_time": 8.39451726200059,
+    "timestamp": 1774528521.0932627,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06822_train.wav"
+  },
+  {
+    "sample_id": 6824,
+    "processing_time": 6.907703717995901,
+    "timestamp": 1774528521.0932631,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06824_train.wav"
+  },
+  {
+    "sample_id": 6825,
+    "processing_time": 4.569413200006238,
+    "timestamp": 1774528521.0932639,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06825_train.wav"
+  },
+  {
+    "sample_id": 6819,
+    "processing_time": 14.779575099993963,
+    "timestamp": 1774528521.0932643,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06819_train.wav"
+  },
+  {
+    "sample_id": 6821,
+    "processing_time": 15.481939481003792,
+    "timestamp": 1774528521.0932648,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06821_train.wav"
+  },
+  {
+    "sample_id": 6828,
+    "processing_time": 4.6760671959928,
+    "timestamp": 1774528554.447502,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06828_train.wav"
+  },
+  {
+    "sample_id": 6830,
+    "processing_time": 4.180649703994277,
+    "timestamp": 1774528554.4475036,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06830_train.wav"
+  },
+  {
+    "sample_id": 6827,
+    "processing_time": 7.994442062001326,
+    "timestamp": 1774528554.4475043,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06827_train.wav"
+  },
+  {
+    "sample_id": 6829,
+    "processing_time": 6.097848760007764,
+    "timestamp": 1774528554.4475048,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06829_train.wav"
+  },
+  {
+    "sample_id": 6826,
+    "processing_time": 13.970103008003207,
+    "timestamp": 1774528554.4475052,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06826_train.wav"
+  },
+  {
+    "sample_id": 6835,
+    "processing_time": 2.5573532650014386,
+    "timestamp": 1774528554.4475057,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06835_train.wav"
+  },
+  {
+    "sample_id": 6831,
+    "processing_time": 9.220852131009451,
+    "timestamp": 1774528554.447506,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06831_train.wav"
+  },
+  {
+    "sample_id": 6832,
+    "processing_time": 9.120610284007853,
+    "timestamp": 1774528554.4475064,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06832_train.wav"
+  },
+  {
+    "sample_id": 6833,
+    "processing_time": 9.502736586000537,
+    "timestamp": 1774528554.4475067,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06833_train.wav"
+  },
+  {
+    "sample_id": 6834,
+    "processing_time": 10.28854231000878,
+    "timestamp": 1774528554.4475071,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06834_train.wav"
+  },
+  {
+    "sample_id": 6838,
+    "processing_time": 7.115483084009611,
+    "timestamp": 1774528554.4475076,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06838_train.wav"
+  },
+  {
+    "sample_id": 6837,
+    "processing_time": 10.063522821990773,
+    "timestamp": 1774528554.4475079,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06837_train.wav"
+  },
+  {
+    "sample_id": 6839,
+    "processing_time": 7.779406154004391,
+    "timestamp": 1774528554.4475086,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06839_train.wav"
+  },
+  {
+    "sample_id": 6836,
+    "processing_time": 12.639469084009761,
+    "timestamp": 1774528554.4475088,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06836_train.wav"
+  },
+  {
+    "sample_id": 6841,
+    "processing_time": 4.1657959329895675,
+    "timestamp": 1774528554.4475093,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06841_train.wav"
+  },
+  {
+    "sample_id": 6842,
+    "processing_time": 3.964295302008395,
+    "timestamp": 1774528554.4475095,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06842_train.wav"
+  },
+  {
+    "sample_id": 6845,
+    "processing_time": 3.9756101929961005,
+    "timestamp": 1774528554.44751,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06845_train.wav"
+  },
+  {
+    "sample_id": 6846,
+    "processing_time": 5.277041466993978,
+    "timestamp": 1774528554.4475105,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06846_train.wav"
+  },
+  {
+    "sample_id": 6844,
+    "processing_time": 8.000672353999107,
+    "timestamp": 1774528554.4475107,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06844_train.wav"
+  },
+  {
+    "sample_id": 6847,
+    "processing_time": 3.713983922993066,
+    "timestamp": 1774528554.4475112,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06847_train.wav"
+  },
+  {
+    "sample_id": 6843,
+    "processing_time": 13.53290030399512,
+    "timestamp": 1774528590.3720663,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06843_train.wav"
+  },
+  {
+    "sample_id": 6840,
+    "processing_time": 23.625048371992307,
+    "timestamp": 1774528590.372068,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06840_train.wav"
+  },
+  {
+    "sample_id": 6851,
+    "processing_time": 3.828965414999402,
+    "timestamp": 1774528590.3720684,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06851_train.wav"
+  },
+  {
+    "sample_id": 6849,
+    "processing_time": 9.154539551003836,
+    "timestamp": 1774528590.3720691,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06849_train.wav"
+  },
+  {
+    "sample_id": 6852,
+    "processing_time": 6.398746264007059,
+    "timestamp": 1774528590.3720696,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06852_train.wav"
+  },
+  {
+    "sample_id": 6854,
+    "processing_time": 4.587864114990225,
+    "timestamp": 1774528590.3720703,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06854_train.wav"
+  },
+  {
+    "sample_id": 6848,
+    "processing_time": 15.211280682997312,
+    "timestamp": 1774528590.3720706,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06848_train.wav"
+  },
+  {
+    "sample_id": 6850,
+    "processing_time": 16.22360949299764,
+    "timestamp": 1774528590.3720715,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06850_train.wav"
+  },
+  {
+    "sample_id": 6853,
+    "processing_time": 11.043530350012588,
+    "timestamp": 1774528590.372072,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06853_train.wav"
+  },
+  {
+    "sample_id": 6857,
+    "processing_time": 5.3265218250016915,
+    "timestamp": 1774528590.3720725,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06857_train.wav"
+  },
+  {
+    "sample_id": 6855,
+    "processing_time": 6.8927898020047,
+    "timestamp": 1774528590.372073,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 1,
+    "audio_path": "output/batch_14/b14_06855_train.wav"
+  },
+  {
+    "sample_id": 6856,
+    "processing_time": 8.562260672013508,
+    "timestamp": 1774528590.3720737,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06856_train.wav"
+  },
+  {
+    "sample_id": 6860,
+    "processing_time": 4.193184482996003,
+    "timestamp": 1774528590.3720741,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06860_train.wav"
+  },
+  {
+    "sample_id": 6858,
+    "processing_time": 10.474315131999901,
+    "timestamp": 1774528590.3720748,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06858_train.wav"
+  },
+  {
+    "sample_id": 6859,
+    "processing_time": 9.038077482997323,
+    "timestamp": 1774528590.3720753,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 3,
+    "audio_path": "output/batch_14/b14_06859_train.wav"
+  },
+  {
+    "sample_id": 6863,
+    "processing_time": 4.254639068007236,
+    "timestamp": 1774528590.3720758,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06863_train.wav"
+  },
+  {
+    "sample_id": 6862,
+    "processing_time": 10.490383597003529,
+    "timestamp": 1774528590.3720763,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06862_train.wav"
+  },
+  {
+    "sample_id": 6864,
+    "processing_time": 5.120200815988937,
+    "timestamp": 1774528590.3720767,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 2,
+    "audio_path": "output/batch_14/b14_06864_train.wav"
+  },
+  {
+    "sample_id": 6866,
+    "processing_time": 5.1366014429950155,
+    "timestamp": 1774528590.3720772,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 5,
+    "audio_path": "output/batch_14/b14_06866_train.wav"
+  },
+  {
+    "sample_id": 6867,
+    "processing_time": 3.6175645679904846,
+    "timestamp": 1774528590.372078,
+    "model_name": "KittenML/kitten-tts-mini-0.8",
+    "status": "completed",
+    "worker_id": 4,
+    "audio_path": "output/batch_14/b14_06867_train.wav"
+  }
+]
